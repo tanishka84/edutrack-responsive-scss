@@ -71,7 +71,7 @@ Follow these instructions to set up and run the project locally.
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repository-url>
+    git clone https://github.com/tanishka84/edutrack-responsive-scss.git
     cd edutrack-responsive-scss
     ```
 

@@ -1,0 +1,120 @@
+{
+  "container1": {
+    "title": "Container 1",
+    "images": [
+      "/images/carousel-1.jpg",
+      "/images/carousel-2.jpg",
+      "/images/carousel-3.jpg"
+    ]
+  },
+  "container2": {
+    "title": "Container 2",
+    "heading": "Welcome to EduTrack",
+    "paragraphs": [
+      "EduTrack is a modern learning platform designed to provide a seamless educational experience. Our curriculum is crafted by industry experts to help you master the skills needed for tomorrow's challenges.",
+      "This section demonstrates dynamic text content loaded from a JSON file, styled with SCSS for optimal readability."
+    ]
+  },
+  "container3": {
+    "title": "Container 3",
+    "slides": [
+      {
+        "image": "/images/carousel-2.jpg",
+        "caption": "Interactive Learning Modules"
+      },
+      {
+        "image": "/images/carousel-3.jpg",
+        "caption": "Expert-Led Video Courses"
+      }
+    ]
+  },
+  "container4": {
+    "title": "Container 4",
+    "heading": "Static Content Showcase",
+    "image": "/images/static-image.jpg",
+    "text": "This container holds static content, such as an image and descriptive text. It's ideal for feature highlights, testimonials, or informational blocks that don't require user interaction."
+  },
+  "container5": {
+    "title": "Container 5",
+    "buttons": [
+      {
+        "id": "buttonA",
+        "text": "Button A"
+      },
+      {
+        "id": "buttonB",
+        "text": "Button B"
+      }
+    ]
+  },
+  "container6": {
+    "title": "Container 6",
+    "heading": "Student Progress",
+    "sliders": [
+      {
+        "label": "Course Completion",
+        "value": 75
+      },
+      {
+        "label": "Quiz Accuracy",
+        "value": 92
+      },
+      {
+        "label": "Project Submission",
+        "value": 50
+      }
+    ]
+  },
+  "coursesPage": {
+    "title": "Available Courses",
+    "courses": [
+      {
+        "id": 1,
+        "title": "React for Beginners",
+        "description": "Master the fundamentals of React and build modern web applications.",
+        "image": "/images/carousel-1.jpg"
+      },
+      {
+        "id": 2,
+        "title": "Advanced SCSS",
+        "description": "Dive deep into Sass to write powerful, maintainable CSS.",
+        "image": "/images/carousel-2.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Responsive Design",
+        "description": "Learn the principles of creating websites that work on any device.",
+        "image": "/images/carousel-3.jpg"
+      }
+    ]
+  },
+  "studentsPage": {
+    "title": "Student Roster",
+    "students": [
+      {
+        "id": "S001",
+        "name": "Alice Johnson",
+        "course": "React for Beginners",
+        "progress": 95
+      },
+      {
+        "id": "S002",
+        "name": "Bob Williams",
+        "course": "Advanced SCSS",
+        "progress": 82
+      },
+      {
+        "id": "S003",
+        "name": "Charlie Brown",
+        "course": "React for Beginners",
+        "progress": 76
+      },
+      {
+        "id": "S004",
+        "name": "Diana Miller",
+        "course": "Responsive Design",
+        "progress": 88
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+// /src/containers/Container6/Container6.scss
+@use '../../styles/variables' as v;
+
+@keyframes fill-progress {
+  from {
+    width: 0%;
+  }
+}
+
+.container-6 {
+  .sliders-wrapper {
+    margin-top: 15px;
+    width: 100%;
+  }
+
+  .progress-bar-container {
+    margin-bottom: 20px;
+    
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    .progress-bar {
+      width: 100%;
+      background-color: #e0e0e0;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 20px;
+      background-color: v.$primary-color;
+      color: v.$light-text-color;
+      text-align: center;
+      line-height: 20px;
+      font-size: 0.8rem;
+      border-radius: 20px;
+
+      animation: fill-progress 1.5s ease-in-out forwards;
+    }
+  }
+}
